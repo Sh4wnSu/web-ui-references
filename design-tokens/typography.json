@@ -1,0 +1,41 @@
+{
+  "sans": "-apple-system, BlinkMacSystemFont, \"Inter\", \"PingFang SC\", \"Noto Sans SC\", \"Source Han Sans SC\", \"Microsoft YaHei\", sans-serif",
+  "mono": "\"SF Mono\", \"Menlo\", \"Maple Mono CN\", \"Sarasa Mono SC\", \"Geist Mono\", ui-monospace, monospace",
+  "bilingualMono": "\"Maple Mono CN\", \"Sarasa Mono SC\", ui-monospace, monospace",
+  "table": {
+    "compact": 12,
+    "standard": 13,
+    "comfortable": 15
+  },
+  "chart": {
+    "kpi": [
+      32,
+      48
+    ],
+    "unit": [
+      14,
+      18
+    ],
+    "axis": [
+      11,
+      12
+    ],
+    "legend": [
+      12,
+      13
+    ],
+    "title": [
+      16,
+      20
+    ],
+    "tooltip": [
+      14,
+      18
+    ]
+  },
+  "code": {
+    "size": 13,
+    "lineHeight": 1.65
+  },
+  "numeric": "tabular-nums lining-nums"
+}
