@@ -1,0 +1,2 @@
+# Data and code typography
+Apple-inspired typography for tables, charts and code. Use proportional UI fonts with tabular numerals for data, and monospace for code. [Font catalog](font-families.md) · [Bilingual](bilingual-typography.md) · [Tables](table-typography.md) · [Charts](chart-typography.md) · [Code](code-typography.md) · [Licensing](font-licensing.md) · [Gallery](../../examples/typography/index.html). No font binaries or external links are included.
