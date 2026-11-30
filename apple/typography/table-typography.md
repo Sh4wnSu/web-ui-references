@@ -1,0 +1,2 @@
+# Table typography
+UI sans: SF Pro system, Inter, PingFang SC, Noto Sans SC. Compact 12px, standard 13–14px, comfortable 14–15px. Headers 12–13px medium; body 400; important values 500. Numeric columns right aligned with tabular-nums lining-nums; use consistent precision and units. Do not use monospace for entire table. IDs and hashes may use mono. Use ellipsis with accessible full value where necessary. Avoid excessive negative tracking in Chinese.
