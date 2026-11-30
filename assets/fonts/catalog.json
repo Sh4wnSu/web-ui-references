@@ -1,0 +1,131 @@
+{
+  "policy": "local-font-reference-only; no binaries; exact release licenses not audited",
+  "families": [
+    {
+      "family": "SF Pro Text",
+      "project": "Apple",
+      "licenseCategory": "system",
+      "use": "表格、导航、正文"
+    },
+    {
+      "family": "SF Pro Display",
+      "project": "Apple",
+      "licenseCategory": "system",
+      "use": "KPI、大数字"
+    },
+    {
+      "family": "SF Compact",
+      "project": "Apple",
+      "licenseCategory": "system",
+      "use": "紧凑数字、坐标轴参考"
+    },
+    {
+      "family": "SF Pro Rounded",
+      "project": "Apple",
+      "licenseCategory": "system",
+      "use": "健康、进度圆环"
+    },
+    {
+      "family": "PingFang SC",
+      "project": "Apple",
+      "licenseCategory": "system",
+      "use": "简体中文界面"
+    },
+    {
+      "family": "Helvetica Neue",
+      "project": "Monotype",
+      "licenseCategory": "commercial",
+      "use": "传统界面回退"
+    },
+    {
+      "family": "Inter",
+      "project": "Inter",
+      "licenseCategory": "OFL",
+      "use": "表格、图表、通用界面"
+    },
+    {
+      "family": "Geist Sans",
+      "project": "Geist",
+      "licenseCategory": "OFL",
+      "use": "专业后台"
+    },
+    {
+      "family": "Noto Sans SC",
+      "project": "Noto",
+      "licenseCategory": "OFL",
+      "use": "跨平台中文"
+    },
+    {
+      "family": "Source Han Sans SC",
+      "project": "Source Han Sans",
+      "licenseCategory": "OFL",
+      "use": "跨平台中文"
+    },
+    {
+      "family": "Sarasa UI SC",
+      "project": "Sarasa Gothic",
+      "licenseCategory": "OFL",
+      "use": "中英文统一界面"
+    },
+    {
+      "family": "SF Mono",
+      "project": "Apple",
+      "licenseCategory": "system",
+      "use": "代码、日志"
+    },
+    {
+      "family": "Menlo",
+      "project": "Apple system",
+      "licenseCategory": "system",
+      "use": "macOS 等宽回退"
+    },
+    {
+      "family": "Geist Mono",
+      "project": "Geist",
+      "licenseCategory": "OFL",
+      "use": "代码、API"
+    },
+    {
+      "family": "JetBrains Mono",
+      "project": "JetBrains Mono",
+      "licenseCategory": "OFL",
+      "use": "长代码"
+    },
+    {
+      "family": "Maple Mono CN",
+      "project": "Maple Mono",
+      "licenseCategory": "OFL",
+      "use": "中文代码、终端"
+    },
+    {
+      "family": "Sarasa Mono SC",
+      "project": "Sarasa Gothic",
+      "licenseCategory": "OFL",
+      "use": "高密度中英文日志"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "project": "IBM Plex",
+      "licenseCategory": "OFL",
+      "use": "工程日志"
+    },
+    {
+      "family": "Source Code Pro",
+      "project": "Source Code Pro",
+      "licenseCategory": "OFL",
+      "use": "代码"
+    },
+    {
+      "family": "Fira Code",
+      "project": "Fira Code",
+      "licenseCategory": "OFL",
+      "use": "支持连字的代码"
+    },
+    {
+      "family": "Cascadia Code",
+      "project": "Cascadia Code",
+      "licenseCategory": "OFL",
+      "use": "终端"
+    }
+  ]
+}
