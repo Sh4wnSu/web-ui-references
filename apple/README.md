@@ -17,3 +17,6 @@
 [按钮设计体系](buttons/README.md)
 
 [完整组件分类索引](component-index.md)
+
+
+[Data and code typography](typography/README.md)
