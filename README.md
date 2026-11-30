@@ -59,3 +59,6 @@ Web UI 设计参考知识库：设计原则、实现规范、Design Tokens 与�
 
 ## 侧边栏账号入口
 [设计规范](apple/navigation/account/README.md) · [交互图库](examples/sidebar-account/index.html) · [Tokens](design-tokens/account.css)
+
+
+[Data and code typography](apple/typography/README.md)
