@@ -11,3 +11,5 @@ SF Pro 为系统字体，SF Pro Rounded 更柔和，New York 为衬线，SF Mono
 |辅助|13–15|12–13|400|
 |标注|12|11–12|400–500|
 大标题行高 1.05–1.15，普通标题 1.2–1.3，正文 1.45–1.65，中文 1.6–1.8。英文标题字距 -0.02 至 -0.045em，正文 -0.01 至 0；中文正常。正文宽度 60–75 英文字符。数字采用 tabular-nums。避免小字号细字重。
+
+[Data and code typography](typography/README.md)
