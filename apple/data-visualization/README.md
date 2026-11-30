@@ -21,3 +21,6 @@
 [66 项图表分类索引](source-catalog.md)
 
 - [图表配色 A/B/C](chart-colors.md)
+
+
+[Data and code typography](../typography/chart-typography.md)
