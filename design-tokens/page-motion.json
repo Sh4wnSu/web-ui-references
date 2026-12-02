@@ -1,0 +1,81 @@
+{
+  "note": "Original Web reference parameters; not Apple official",
+  "easing": "cubic-bezier(.22,1,.36,1)",
+  "presets": {
+    "fade": {
+      "duration": 220,
+      "y": 0,
+      "scale": 1,
+      "blur": 0
+    },
+    "lift": {
+      "duration": 300,
+      "y": 8,
+      "scale": 1,
+      "blur": 0
+    },
+    "blur": {
+      "duration": 320,
+      "y": 5,
+      "scale": 1,
+      "blur": 3
+    },
+    "zoom": {
+      "duration": 340,
+      "y": 0,
+      "scale": 0.98,
+      "blur": 0
+    },
+    "stagger": {
+      "duration": 320,
+      "y": 8,
+      "scale": 1,
+      "blur": 0,
+      "stagger": 40
+    },
+    "spring": {
+      "duration": null,
+      "y": 14,
+      "scale": 0.985,
+      "blur": 0,
+      "spring": {
+        "stiffness": 380,
+        "damping": 38,
+        "mass": 1
+      }
+    },
+    "depth": {
+      "duration": 330,
+      "y": 10,
+      "scale": 1,
+      "blur": 1,
+      "stagger": 40
+    },
+    "cascade": {
+      "duration": 300,
+      "y": 9,
+      "scale": 1,
+      "blur": 0,
+      "stagger": 35
+    }
+  },
+  "route": {
+    "fadeUp": 220,
+    "crossfade": 200,
+    "sharedElement": 360
+  },
+  "defaults": {
+    "duration": 300,
+    "stagger": 40,
+    "maxGroupDelay": 160,
+    "displacement": 8,
+    "blur": 2
+  },
+  "springSampling": {
+    "maxDuration": 1800,
+    "stepSeconds": 0.001,
+    "displacementThreshold": 0.005,
+    "velocityThreshold": 0.02
+  },
+  "reducedMotion": "instant"
+}
