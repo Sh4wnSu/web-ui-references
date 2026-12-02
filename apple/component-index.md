@@ -16,3 +16,5 @@
 - [App icons](app-icons/README.md)
 
 - [Sidebar account](navigation/account/README.md)
+
+- [Page motion](page-motion/README.md)
