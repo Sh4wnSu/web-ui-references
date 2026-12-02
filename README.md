@@ -62,3 +62,6 @@ Web UI 设计参考知识库：设计原则、实现规范、Design Tokens 与�
 
 
 [Data and code typography](apple/typography/README.md)
+
+## 主体页面入场与切换动效
+[Page Motion 设计与实现](apple/page-motion/README.md) · [8 种入场与页面切换实验室](examples/page-motion/index.html) · [Tokens](design-tokens/page-motion.css)
