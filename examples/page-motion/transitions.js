@@ -31,7 +31,7 @@ function stopTransition(){
   clearNames();cancelEntrance();
 }
 function navigate(next,requested){
-  if(next===route)return;
+  if(next===route){if(nativeTransition){stopTransition();status('Navigation cancelled · current page retained');}return;}
   const old=route;
   stopTransition();
   const seq=sequence;
@@ -48,11 +48,11 @@ function navigate(next,requested){
     if(seq!==sequence)return;
     if(route!==next)render(next);
     clearNames();
-    if(!motionPreference.matches&&kind!=='none'){
+    if(!motionPreference.matches&&kind!=='none'&&typeof page.animate==='function'){
       if(kind==='crossfade')animateOwned(page,[{opacity:0},{opacity:1}],200);
       else lift(page,220,0,6,0);
     }
-    status(kind==='none'?'Instant route':(kind==='crossfade'?'Fade (new content only)':'Fade Up')+' · '+Math.round((kind==='crossfade'?200:220)*motionScale())+'ms'+((kind==='shared'||kind==='crossfade')?' · native transition fallback':''));
+    status(kind==='none'||typeof page.animate!=='function'||motionPreference.matches?'Instant route':(kind==='crossfade'?'Fade (new content only)':'Fade Up')+' · '+Math.round((kind==='crossfade'?200:220)*motionScale())+'ms'+((kind==='shared'||kind==='crossfade')?' · native transition fallback':''));
   }
   if((kind==='crossfade'||shared)&&typeof document.startViewTransition==='function'){
     document.documentElement.style.setProperty('--vt-duration',duration*motionScale()+'ms');
