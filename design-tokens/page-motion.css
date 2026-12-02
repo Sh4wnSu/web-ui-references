@@ -1,0 +1,28 @@
+:root {
+  --page-ease: cubic-bezier(.22,1,.36,1);
+  --page-duration: 300ms;
+  --page-distance: 8px;
+  --page-stagger: 40ms;
+  --page-route-duration: 220ms;
+  --page-crossfade-duration: 200ms;
+  --page-shared-duration: 360ms;
+}
+@keyframes page-motion-enter {
+  from { opacity: 0; transform: translateY(var(--page-distance)); }
+  to { opacity: 1; transform: none; }
+}
+/* Apply only for a committed entrance, not routine renders. */
+.page-enter > [data-entrance] {
+  animation: page-motion-enter var(--page-duration) var(--page-ease) both;
+  animation-delay: var(--page-delay, 0ms);
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-enter > [data-entrance] { animation: none; }
+  :root {
+    --page-duration: 0ms;
+    --page-stagger: 0ms;
+    --page-route-duration: 0ms;
+    --page-crossfade-duration: 0ms;
+    --page-shared-duration: 0ms;
+  }
+}
