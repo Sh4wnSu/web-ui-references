@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page Motion Lab</title><link rel="stylesheet" href="../../design-tokens/page-motion.css"><link rel="stylesheet" href="entrance.css"></head>
+<body><main class="lab"><h1>Page Motion Lab</h1>
+<div class="controls" aria-label="Motion controls">
+  <label>入场效果<select id="preset"><option value="fade">Fade</option><option value="lift">Fade Up</option><option value="blur">Blur Fade</option><option value="zoom">Soft Zoom</option><option value="stagger" selected>Stagger</option><option value="spring">Spring</option><option value="depth">Layered</option><option value="cascade">Cascade</option></select></label>
+  <label>播放速度<select id="speed"><option value="1">1×</option><option value="2">0.5×</option><option value="4">0.25×</option></select></label>
+  <label>路由切换<select id="routeMotion"><option value="lift">Fade Up</option><option value="crossfade">Crossfade</option><option value="none">Instant</option></select></label>
+  <button id="replay" class="primary">重播入场</button>
+  <button id="refresh">刷新数据</button>
+</div>
+<div class="controls parameters">
+  <label>时长 <output id="durationValue"></output><input id="duration" type="range" min="120" max="600" step="10" value="320"></label>
+  <label>位移 <output id="distanceValue"></output><input id="distance" type="range" min="0" max="24" value="8"></label>
+  <label>模糊 <output id="blurValue"></output><input id="blur" type="range" min="0" max="8" value="0"></label>
+  <label>错峰间隔 <output id="staggerValue"></output><input id="stagger" type="range" min="0" max="80" step="5" value="40"></label>
+</div>
+<fieldset id="springControls" hidden><legend>Spring</legend><div class="controls parameters">
+  <label>Stiffness <output id="stiffnessValue"></output><input id="stiffness" type="range" min="100" max="700" step="10" value="380"></label>
+  <label>Damping <output id="dampingValue"></output><input id="damping" type="range" min="10" max="70" step="1" value="38"></label>
+  <label>Mass <output id="massValue"></output><input id="mass" type="range" min=".5" max="2" step=".1" value="1"></label>
+</div></fieldset>
+<p id="motionStatus" role="status" class="status"></p>
+<div class="workspace">
+  <aside class="sidebar"><div class="brand"><span class="brand-icon">W</span><span>Workspace</span></div>
+    <nav aria-label="Workspace"><button data-route="overview" aria-current="page"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><span>Overview</span></button><button data-route="models"><svg viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>Models</span></button><button data-route="activity"><svg viewBox="0 0 24 24"><path d="M2 13h5l3-8 4 14 3-6h5"/></svg><span>Activity</span></button></nav>
+    <div class="account"><span class="avatar">AM</span><div class="identity"><strong>Alex Morgan</strong><small>Professional</small></div></div>
+  </aside>
+  <div class="main-shell"><div class="toolbar"><strong>Workspace</strong><span class="toolbar-status"><span class="dot"></span> Online</span></div><section id="page" class="page" aria-label="Page content"></section></div>
+</div>
+<p class="footnote">模拟数据。主体页面动画独立于侧栏。Models → Model Alpha → Back 演示共享元素过渡。</p>
+<noscript>此交互示例需要启用 JavaScript。</noscript>
+</main><script src="entrance.js"></script><script src="transitions.js"></script></body></html>
